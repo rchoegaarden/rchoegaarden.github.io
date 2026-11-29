@@ -109,7 +109,7 @@ a:hover {
 	overflow-y: auto;
   }
   .secleft {
-	margin: 0px;
+	margin-right: 0px;
   }
   #banner, .parent {
     padding: 0px;
