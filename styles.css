@@ -82,7 +82,7 @@ a:hover {
   body {
     font-size: 1.5rem;
 	padding: 5px;
-	width: calc(98vw - 15px);
+	width: calc(97vw - 10px);
   }
   #rcimage, hr:not(.full) {
     display: none;
