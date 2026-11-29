@@ -46,6 +46,9 @@ h3 {
 .sec p {
   margin-left: 15px;
 }
+.secleft {
+  margin-right: 20px;
+}
 a:link, a:visited {
   color: #E03010;
   text-decoration: none;
@@ -106,6 +109,9 @@ a:hover {
 	max-height: 1000px;
 	border-radius: 20px;
 	overflow-y: auto;
+  }
+  .secleft {
+	margin-right: 20px;
   }
   #banner, .parent {
     padding: 0px;
