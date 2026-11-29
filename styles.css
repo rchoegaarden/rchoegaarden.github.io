@@ -83,7 +83,7 @@ a:hover {
     font-size: 1.5rem;
 	padding: 5px;
 	margin: 0px;
-	width: calc(98vw - 10px);
+	width: calc(98vw - 15px);
   }
   .mediahide {
     display: none;
