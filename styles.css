@@ -85,7 +85,7 @@ a:hover {
 	margin: 0px;
 	width: calc(98vw - 10px);
   }
-  #rcimage, hr:not(.full) {
+  .mediahide {
     display: none;
   }
   #images {
