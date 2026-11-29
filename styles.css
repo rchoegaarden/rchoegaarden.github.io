@@ -83,7 +83,7 @@ a:hover {
     font-size: 1.5rem;
 	padding: 5px;
 	margin: 0px;
-	width: calc(97vw - 10px);
+	width: calc(96vw - 10px);
   }
   #rcimage, hr:not(.full) {
     display: none;
@@ -95,7 +95,7 @@ a:hover {
   .parent, .sec, #banner, #nieuws {
     display: block;
     float: none;
-	width: 98%;
+	width: 100%;
 	box-sizing: content-box;
   }
   .sec, #nieuws {
